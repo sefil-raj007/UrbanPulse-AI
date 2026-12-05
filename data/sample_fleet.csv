@@ -1,0 +1,25 @@
+bus_id,route_id,route_name,lat,lon,hour,minute,weekend,rain,remaining_km,speed_kmh,traffic_index,occupancy_pct,deviation_km,eta_minutes,predicted_demand_pct,congestion,route_deviation,overcrowded,alert
+R01-B01,R01,North corridor,12.913876,74.822648,9,0,0,0,8.517,20.86,0.515,61.2,0.0,36.1,69.9,Moderate,False,False,None
+R01-B02,R01,North corridor,12.931858,74.81271,9,0,0,0,6.246,9.19,0.773,72.2,0.0,53.4,69.6,High,False,False,High congestion
+R01-B03,R01,North corridor,12.950418,74.804278,9,0,0,0,3.975,19.9,0.627,78.7,0.0,19.4,78.5,Moderate,False,False,None
+R01-B04,R01,North corridor,12.970179,74.798976,9,0,0,0,1.703,22.43,0.625,63.8,0.0,7.4,79.6,Moderate,False,False,None
+R01-B05,R01,North corridor,12.881194,74.837944,9,0,0,0,12.514,23.23,0.523,43.4,0.0,45.8,68.4,Moderate,False,False,None
+R01-B06,R01,North corridor,12.907958,74.838666,9,0,0,0,10.243,21.3,0.525,45.1,1.248,41.6,68.2,Moderate,True,False,Route deviation
+R02-B01,R02,East corridor,12.885928,74.884486,9,0,0,0,8.099,31.43,0.39,75.7,0.0,26.7,70.8,Low,False,False,None
+R02-B02,R02,East corridor,12.891594,74.903543,9,0,0,0,5.939,16.09,0.692,86.5,0.0,32.2,63.9,Moderate,False,True,High occupancy
+R02-B03,R02,East corridor,12.898898,74.921867,9,0,0,0,3.779,32.2,0.373,71.5,0.0,12.6,68.6,Low,False,False,None
+R02-B04,R02,East corridor,12.90867,74.939086,9,0,0,0,1.62,15.9,0.604,50.8,0.0,8.4,69.7,Moderate,False,False,None
+R02-B05,R02,East corridor,12.875079,74.851237,9,0,0,0,11.899,20.92,0.588,79.8,0.0,53.2,74.3,Moderate,False,False,None
+R02-B06,R02,East corridor,12.889363,74.879089,9,0,0,0,9.74,20.61,0.615,67.5,0.536,42.8,73.0,Moderate,True,False,Route deviation
+R03-B01,R03,South corridor,12.840133,74.851607,9,0,0,0,6.179,13.93,0.78,74.8,0.0,36.4,68.6,High,False,False,High congestion
+R03-B02,R03,South corridor,12.826999,74.858644,9,0,0,0,4.531,30.15,0.43,55.6,0.0,14.9,76.3,Low,False,False,None
+R03-B03,R03,South corridor,12.813999,74.865921,9,0,0,0,2.883,13.08,0.566,83.0,0.0,17.4,74.7,Moderate,False,False,None
+R03-B04,R03,South corridor,12.801428,74.873966,9,0,0,0,1.236,12.14,0.633,83.5,0.0,7.7,75.2,Moderate,False,False,None
+R03-B05,R03,South corridor,12.864961,74.843825,9,0,0,0,9.079,12.73,0.655,85.1,0.0,59.3,75.3,Moderate,False,True,High occupancy
+R03-B06,R03,South corridor,12.850594,74.84755,9,0,0,0,7.431,19.04,0.542,80.9,0.0,35.2,70.0,Moderate,False,False,None
+R04-B01,R04,Central connector,12.877606,74.868803,9,0,0,0,7.032,15.82,0.638,71.8,0.0,37.4,72.3,Moderate,False,False,None
+R04-B02,R04,Central connector,12.890995,74.872015,9,0,0,0,5.157,16.48,0.6,81.5,0.0,25.8,71.6,Moderate,False,False,None
+R04-B03,R04,Central connector,12.896451,74.855646,9,0,0,0,3.281,17.03,0.658,72.8,0.0,17.2,73.8,Moderate,False,False,None
+R04-B04,R04,Central connector,12.901908,74.839277,9,0,0,0,1.406,22.26,0.572,93.9,0.0,6.6,73.0,Moderate,False,True,High occupancy
+R04-B05,R04,Central connector,12.851973,74.853547,9,0,0,0,10.332,20.78,0.551,81.6,0.0,45.9,62.5,Moderate,False,False,None
+R04-B06,R04,Central connector,12.866203,74.862828,9,0,0,0,8.457,7.89,0.74,64.6,0.0,81.4,72.0,High,False,False,High congestion
